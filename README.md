@@ -15,7 +15,7 @@ de deux ans à l'issue du stage. Je suis basé à Aix-en-Provence.
 
 ## Projets
 
-**[CCarré](https://github.com/sadaouikhaled2024-git/Ccarree)**
+**[CCarré](https://ccarre-frontend.vercel.app)**
 Plateforme d'échange entre étudiants : publication d'annonces, messagerie,
 signalement, modération et gestion des rôles. TypeScript.
 
@@ -26,7 +26,7 @@ d'applications et système d'avis. React, Vite, API Node.js.
 **[Tokyo Vibe](https://github.com/sadaouikhaled2024-git/tokyo-vibe)**
 Application web e-commerce développée avec Next.js et TypeScript.
 
-**[Portfolio](https://github.com/sadaouikhaled2024-git/portfolio)**
+**[Portfolio](**[Portfolio](https://khaled-sadaoui.vercel.app)**)**
 Mon site personnel, réalisé avec React, Framer Motion et Three.js.
 
 ## Savoir-être
