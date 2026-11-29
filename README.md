@@ -3,8 +3,8 @@
 Étudiant en L3 MIAGE à Aix-Marseille Université. Je développe des applications web
 de bout en bout, de l'interface jusqu'à l'API et la base de données.
 
-Je recherche un stage de 2 à 6 mois à partir de mars 2027, suivi d'une alternance
-de deux ans. Je suis basé à Aix-en-Provence.
+Je recherche un stage de 2 à 6 mois à partir de mars 2027, également ouvert pour poursuivre une alternance
+de deux ans à l'issue du stage. Je suis basé à Aix-en-Provence.
 
 ## Technologies
 
@@ -24,10 +24,24 @@ Application de gestion de projets logiciels avec tableau de bord, catalogue
 d'applications et système d'avis. React, Vite, API Node.js.
 
 **[Tokyo Vibe](https://github.com/sadaouikhaled2024-git/tokyo-vibe)**
-Application web développée avec Next.js et TypeScript.
+Application web e-commerce développée avec Next.js et TypeScript.
 
 **[Portfolio](https://github.com/sadaouikhaled2024-git/portfolio)**
 Mon site personnel, réalisé avec React, Framer Motion et Three.js.
+
+## Savoir-être
+
+- Travail en équipe : projets universitaires menés en groupe, en méthode Scrum
+- Gestion de la pression : en parallèle de mes études, je travaille en restauration,
+  où il faut rester rapide et rigoureux pendant les coups de feu
+- Adaptabilité : j'ai commencé mes études d'informatique en Algérie (ESTIN)
+  avant de les poursuivre en France
+- Autonomie : je mène mes projets personnels de la conception jusqu'à la mise en ligne
+- Communication : je travaille en français et en anglais
+
+## Valeurs
+
+Rigueur, curiosité et sens de responsabilité
 
 ## Langues
 
