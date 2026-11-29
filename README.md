@@ -39,6 +39,17 @@ Mon site personnel, réalisé avec React, Framer Motion et Three.js.
 - Autonomie : je mène mes projets personnels de la conception jusqu'à la mise en ligne
 - Communication : je travaille en français et en anglais
 
+## Savoir-faire
+
+- Concevoir et développer des interfaces web responsives avec React et Next.js
+- Développer des API REST avec Node.js / Express
+- Programmer en orienté objet (Java, TypeScript) : classes, héritage, interfaces, polymorphisme
+- Modéliser et exploiter des bases de données relationnelles et NoSQL
+- Mettre en place l'authentification et la gestion des rôles utilisateurs
+- Conteneuriser une application avec Docker et la déployer en ligne
+- Travailler en équipe avec Git (branches, pull requests) et en méthode Scrum
+- Analyser un besoin et rédiger la documentation technique d'un projet
+  
 ## Valeurs
 
 Rigueur, curiosité et sens de responsabilités.
