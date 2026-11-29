@@ -3,7 +3,7 @@
 Étudiant en L3 MIAGE à Aix-Marseille Université. Je développe des applications web
 de bout en bout, de l'interface jusqu'à l'API et la base de données.
 
-Je recherche un stage de 2 à 6 mois à partir de mars 2027, également ouvert pour poursuivre une alternance
+Je recherche un stage de 2 à 6 mois à partir de mars 2027,je suis également ouvert pour poursuivre une alternance
 de deux ans à l'issue du stage. Je suis basé à Aix-en-Provence.
 
 ## Technologies
@@ -41,7 +41,7 @@ Mon site personnel, réalisé avec React, Framer Motion et Three.js.
 
 ## Valeurs
 
-Rigueur, curiosité et sens de responsabilité
+Rigueur, curiosité et sens de responsabilités.
 
 ## Langues
 
